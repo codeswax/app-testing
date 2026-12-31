@@ -1,0 +1,14 @@
+{
+  "name": "{{PROJECT_NAME}}",
+  "template": "ecommerce",
+  "backend": "nestjs-postgresql",
+  "locale": "es-EC",
+  "currency": "USD",
+  "features": [
+    "catalog",
+    "cart-local",
+    "admin-products",
+    "admin-auth"
+  ],
+  "status": "starter-not-production"
+}

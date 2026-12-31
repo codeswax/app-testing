@@ -1,0 +1,13 @@
+{
+  "name": "plantillas-futuras-generator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "new": "node tools/create-project.mjs",
+    "test": "node --test tools/tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

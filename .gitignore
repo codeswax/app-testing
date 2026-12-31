@@ -1,0 +1,11 @@
+node_modules/
+.pnpm-store/
+generated/
+.DS_Store
+.env
+.env.*
+!.env.example
+.next/
+dist/
+coverage/
+*.log

@@ -1,0 +1,11 @@
+node_modules/
+.next/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+.pnpm-store/
+apps/api/src/generated/prisma/
+*.tsbuildinfo
+.DS_Store

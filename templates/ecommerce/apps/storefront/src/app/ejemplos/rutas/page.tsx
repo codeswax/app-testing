@@ -1,0 +1,5 @@
+import Link from 'next/link';
+import { Card, SectionHeading } from '@starter/ui';
+export default function RoutingLesson() {
+  return <section className="mx-auto max-w-4xl px-5 py-12"><SectionHeading eyebrow="Ejemplo 01 · Routing" title="Rutas basadas en archivos">Este archivo responde a <code>/ejemplos/rutas</code>. Haz clic en un enlace para visitar una ruta dinámica y observar su parámetro.</SectionHeading><div className="grid gap-4 sm:grid-cols-2">{['pedido-123', 'producto-demo'].map(code => <Card key={code}><p className="text-sm text-slate-500">Segmento dinámico</p><h2 className="my-2 font-mono font-bold">{code}</h2><Link className="text-sm font-semibold text-indigo-600 underline" href={`/ejemplos/rutas/${code}`}>Ir a la ruta →</Link></Card>)}</div><pre className="mt-6 overflow-auto rounded-2xl bg-slate-900 p-5 text-sm leading-7 text-indigo-100"><code>{`app/ejemplos/rutas/\n├── page.tsx              → /ejemplos/rutas\n└── [codigo]/page.tsx     → /ejemplos/rutas/:codigo`}</code></pre><Link href="/bienvenida" className="mt-7 inline-block text-sm text-indigo-600">← Volver a la guía</Link></section>;
+}
